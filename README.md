@@ -71,6 +71,7 @@ The final dashboard provides an interactive view of e-commerce sales performance
 ## Project Links
 
 - Kaggle Dataset: https://www.kaggle.com/search?q=ecommerce+sales+dataset
+- Kaggle Notebook: https://www.kaggle.com/code/berlynjoshuadimitui/e-commerce-sales-analysis-data-analytics
 - Google Sheets: https://docs.google.com/spreadsheets/d/1-HlsxAPZKXNZ_0VmkWzWqtPr3WfDcsoPJpYmAXYVTs4/edit?gid=26332350#gid=26332350
 - Power BI File: Available in the repository
 
